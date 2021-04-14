@@ -98,7 +98,7 @@ No longer needed, not being used anymore.
 
 ## Impact on customisations
 
-This update moves a common extension point to a new permanent home. If you've ever extended the \Pureclarity\Core\Model\ProductExport class
+This update moves a common extension point to a new permanent home. If you've ever extended the \Pureclarity\Core\Model\ProductExport class then you will need to make some changes.
 
 If you've added a plugin on afterProcessProduct, this can be moved to be a plugin on \Pureclarity\Core\Model\Feed\Type\Product\RowData, with the function name changed to afterGetRowData
 
